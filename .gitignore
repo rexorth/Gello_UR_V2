@@ -1,0 +1,14 @@
+# SolidWorks temporary / lock files
+~$*
+*.~*
+
+# SolidWorks backup files
+*.bak
+*.sldbak
+*.SLDPRT.bak
+*.SLDASM.bak
+*.SLDDRW.bak
+
+# SolidWorks journal / log
+swxJRNL.*
+*.swj
