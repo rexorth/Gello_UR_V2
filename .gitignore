@@ -12,3 +12,6 @@
 # SolidWorks journal / log
 swxJRNL.*
 *.swj
+
+# Diagram generator tooling (regenerates wiring_diagram.svg; not tracked)
+tools/
